@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "author": "student",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-max7219-matrix",
+      "id": "matrix1",
+      "top": -114.6,
+      "left": 119.01,
+      "attrs": { "chain": "1" }
+    }
+  ],
+  "connections": [
+    [ "uno:5V", "matrix1:VCC", "red", [] ],
+    [ "uno:GND.1", "matrix1:GND", "black", [] ],
+    [ "uno:12", "matrix1:DIN", "green", [] ],
+    [ "uno:10", "matrix1:CS", "orange", [] ],
+    [ "uno:11", "matrix1:CLK", "blue", [] ]
+  ],
+  "dependencies": {}
+}
